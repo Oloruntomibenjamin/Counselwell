@@ -104,16 +104,6 @@ document.querySelectorAll('.faq-question').forEach((question) => {
 	});
 });
 
-const contactForm = document.getElementById('contactForm');
-if (contactForm) {
-	contactForm.addEventListener('submit', (event) => {
-		event.preventDefault();
-		const name = document.getElementById('name').value.trim();
-		alert(`Thanks, ${name}! Your message has been received (demo).`);
-		contactForm.reset();
-	});
-}
-
 const newsletterForm = document.getElementById('newsletterForm');
 if (newsletterForm) {
 	newsletterForm.addEventListener('submit', (event) => {
